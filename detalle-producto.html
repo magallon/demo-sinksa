@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mesa de Trabajo en Acero 304 — SINK-SA</title>
+  <meta name="description"
+    content="Mesa de trabajo en acero inoxidable 304, fabricada a medida para cocinas industriales. Especificaciones técnicas, materiales y cotización. SINK-SA, Castaños, Coahuila.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="src/assets/icons/favicon/favicon.svg">
+  <link rel="icon" type="image/png" sizes="96x96" href="src/assets/icons/favicon/favicon-96x96.png">
+  <link rel="apple-touch-icon" href="src/assets/icons/favicon/apple-touch-icon.png">
+  <link rel="manifest" href="src/assets/icons/favicon/site.webmanifest">
+
+  <!-- Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#137fec',
+            'primary-dark': '#0d5fb3',
+            'bg-dark': '#101922',
+            'bg-card': '#162030',
+            'bg-card-alt': '#0d1520',
+          },
+          fontFamily: {
+            sans: ['Montserrat', 'system-ui', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="src/css/custom.css">
+
+  <style>
+    /* Main image area */
+    .main-img-area {
+      aspect-ratio: 4/3;
+      background: linear-gradient(135deg, #1e3045 0%, #0d1a28 100%);
+      border-radius: 6px;
+      overflow: hidden;
+      position: relative;
+      border: 1px solid rgba(19, 127, 236, 0.12);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Highlight check items */
+    .highlight-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      padding: 0.75rem 0;
+      border-bottom: 1px solid rgba(232, 237, 242, 0.05);
+    }
+
+    .highlight-item:last-child {
+      border-bottom: none;
+    }
+
+    /* Related cards */
+    .related-card {
+      background: #162030;
+      border: 1px solid rgba(232, 237, 242, 0.06);
+      border-radius: 4px;
+      overflow: hidden;
+      transition: border-color 0.25s, transform 0.25s;
+      text-decoration: none;
+      display: block;
+    }
+
+    .related-card:hover {
+      border-color: #137fec;
+      transform: translateY(-3px);
+    }
+
+    .related-card .rc-img {
+      aspect-ratio: 4/3;
+      background: linear-gradient(135deg, #1a2c40 0%, #0d1826 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+  </style>
+</head>
+
+<body class="font-sans" style="background:#101922; color:#e8edf2;">
+
+  <!-- ============================================
+       HEADER
+  ============================================ -->
+  <header id="header" class="fixed top-0 left-0 right-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="flex items-center justify-between" style="height:68px;">
+        <!-- Logo -->
+        <a href="index.html" class="flex-shrink-0">
+          <img src="src/assets/Logo-Sinksa-Horizontal.webp" alt="SINK-SA" class="h-20 w-auto" width="300" height="80">
+        </a>
+
+        <!-- Desktop nav -->
+        <nav class="hidden lg:flex items-center gap-8">
+          <a href="index.html" class="nav-link">Inicio</a>
+          <a href="productos.html" class="nav-link active">Productos</a>
+          <a href="nosotros.html" class="nav-link">Nosotros</a>
+          <a href="nosotros.html#contacto" class="nav-link">Contacto</a>
+        </nav>
+
+        <!-- CTA + hamburger -->
+        <div class="flex items-center gap-4">
+          <a href="nosotros.html#contacto" class="hidden lg:inline-flex btn-primary">
+            Solicitar Cotización
+          </a>
+          <button id="mobile-menu-toggle" class="lg:hidden p-2" style="color:#e8edf2;" aria-expanded="false"
+            aria-label="Abrir menú">
+            <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="hidden lg:hidden"
+      style="background:#101922; border-top:1px solid rgba(232,237,242,0.05);">
+      <div class="max-w-7xl mx-auto px-6 py-5 flex flex-col gap-4">
+        <a href="index.html" class="nav-link py-1">Inicio</a>
+        <a href="productos.html" class="nav-link active py-1">Productos</a>
+        <a href="nosotros.html" class="nav-link py-1">Nosotros</a>
+        <a href="nosotros.html#contacto" class="nav-link py-1">Contacto</a>
+        <a href="nosotros.html#contacto" class="btn-primary mt-2 justify-center">Solicitar Cotización</a>
+      </div>
+    </div>
+  </header>
+
+
+  <main style="padding-top:68px;">
+
+    <!-- ===================================================
+         BREADCRUMB
+    =================================================== -->
+    <div style="background:#162030; border-bottom:1px solid rgba(19,127,236,0.08);">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 py-3">
+        <nav style="display:flex;align-items:center;gap:0.5rem;font-size:0.75rem;color:#8899aa;">
+          <a href="index.html" style="color:#8899aa;text-decoration:none;transition:color 0.2s;"
+            onmouseover="this.style.color='#137fec'" onmouseout="this.style.color='#8899aa'">Inicio</a>
+          <span style="opacity:0.4;">/</span>
+          <a href="productos.html" style="color:#8899aa;text-decoration:none;transition:color 0.2s;"
+            onmouseover="this.style.color='#137fec'" onmouseout="this.style.color='#8899aa'">Productos</a>
+          <span style="opacity:0.4;">/</span>
+          <span style="color:#e8edf2;">Mesa de Trabajo en Acero 304</span>
+        </nav>
+      </div>
+    </div>
+
+
+    <!-- ===================================================
+         PRODUCT DETAIL — MAIN
+    =================================================== -->
+    <section class="py-14">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+
+          <!-- LEFT — Gallery -->
+          <div data-animate>
+
+            <!-- Main image -->
+            <div class="main-img-area mb-3" id="main-img-container">
+              <img id="main-product-img"
+                src="https://images.unsplash.com/photo-1760001553414-5634201efc36?auto=format&fit=crop&w=900&q=85"
+                alt="Mesa de trabajo acero inoxidable 304" class="w-full h-full object-cover" loading="eager"
+                fetchpriority="high" width="900" height="675">
+            </div>
+
+            <!-- Thumbnails -->
+            <div class="thumb-strip">
+              <div class="thumb-item active"
+                onclick="switchImg(this,'https://images.unsplash.com/photo-1760001553414-5634201efc36?auto=format&fit=crop&w=900&q=85')">
+                <img src="https://images.unsplash.com/photo-1760001553414-5634201efc36?auto=format&fit=crop&w=200&q=80"
+                  alt="Vista 1" loading="lazy" width="200" height="150">
+              </div>
+              <div class="thumb-item"
+                onclick="switchImg(this,'https://images.unsplash.com/photo-1749478072094-d21cb929490c?auto=format&fit=crop&w=900&q=85')">
+                <img src="https://images.unsplash.com/photo-1749478072094-d21cb929490c?auto=format&fit=crop&w=200&q=80"
+                  alt="Vista 2" loading="lazy" width="200" height="150">
+              </div>
+              <div class="thumb-item"
+                onclick="switchImg(this,'https://images.unsplash.com/photo-1591105315376-e203bd60e3c3?auto=format&fit=crop&w=900&q=85')">
+                <img src="https://images.unsplash.com/photo-1591105315376-e203bd60e3c3?auto=format&fit=crop&w=200&q=80"
+                  alt="Vista 3" loading="lazy" width="200" height="150">
+              </div>
+              <div class="thumb-item"
+                onclick="switchImg(this,'https://images.unsplash.com/photo-1745764338561-eef19b47526f?auto=format&fit=crop&w=900&q=85')">
+                <img src="https://images.unsplash.com/photo-1745764338561-eef19b47526f?auto=format&fit=crop&w=200&q=80"
+                  alt="Vista 4" loading="lazy" width="200" height="150">
+              </div>
+            </div>
+
+          </div>
+
+
+          <!-- RIGHT — Info -->
+          <div data-animate data-delay="150">
+
+            <!-- Category + name -->
+            <span class="badge mb-4" style="display:inline-block;">Industria Alimenticia</span>
+            <h1 class="font-black text-white mb-3" style="font-size:2rem; line-height:1.1;">
+              Mesa de Trabajo<br>en Acero 304
+            </h1>
+            <p class="mb-6" style="font-size:0.9375rem;color:#8899aa;line-height:1.75;">
+              Superficie de trabajo en acero inoxidable grado 304, diseñada para entornos de alta exigencia en cocinas
+              industriales y plantas de procesamiento de alimentos. Fabricada a medida según las especificaciones de tu
+              proyecto.
+            </p>
+
+            <!-- Quick specs summary -->
+            <div class="grid grid-cols-2 gap-3 mb-8">
+              <div
+                style="background:#162030;border:1px solid rgba(19,127,236,0.1);border-radius:4px;padding:0.875rem 1rem;">
+                <div
+                  style="font-size:0.6rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:#8899aa;margin-bottom:0.25rem;">
+                  Material</div>
+                <div style="font-size:0.875rem;font-weight:700;color:#e8edf2;">Acero Inox 304</div>
+              </div>
+              <div
+                style="background:#162030;border:1px solid rgba(19,127,236,0.1);border-radius:4px;padding:0.875rem 1rem;">
+                <div
+                  style="font-size:0.6rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:#8899aa;margin-bottom:0.25rem;">
+                  Acabado</div>
+                <div style="font-size:0.875rem;font-weight:700;color:#e8edf2;">Cepillado 2B</div>
+              </div>
+              <div
+                style="background:#162030;border:1px solid rgba(19,127,236,0.1);border-radius:4px;padding:0.875rem 1rem;">
+                <div
+                  style="font-size:0.6rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:#8899aa;margin-bottom:0.25rem;">
+                  Dimensiones</div>
+                <div style="font-size:0.875rem;font-weight:700;color:#e8edf2;">A medida</div>
+              </div>
+              <div
+                style="background:#162030;border:1px solid rgba(19,127,236,0.1);border-radius:4px;padding:0.875rem 1rem;">
+                <div
+                  style="font-size:0.6rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:#8899aa;margin-bottom:0.25rem;">
+                  Calibre</div>
+                <div style="font-size:0.875rem;font-weight:700;color:#e8edf2;">14–18 GA</div>
+              </div>
+            </div>
+
+            <!-- CTA principal -->
+            <a href="nosotros.html#contacto" class="btn-primary w-full justify-center mb-3"
+              style="padding-top:1rem;padding-bottom:1rem;">
+              Solicitar cotización de este producto
+              <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+              </svg>
+            </a>
+
+            <!-- Secondary CTA -->
+            <a href="nosotros.html#contacto" class="btn-ghost w-full justify-center mb-6">
+              <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+              </svg>
+              Enviar consulta por correo
+            </a>
+
+            <!-- Trust note -->
+            <div
+              style="display:flex;align-items:center;gap:0.5rem;padding:0.875rem 1rem;background:rgba(19,127,236,0.07);border:1px solid rgba(19,127,236,0.16);border-radius:4px;">
+              <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="#137fec" stroke-width="1.8"
+                style="flex-shrink:0;">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+              </svg>
+              <p style="font-size:0.78rem;color:#8899aa;line-height:1.5;">Fabricación 100% a medida · Respuesta en menos
+                de 24 hrs · Sin costo de cotización</p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===================================================
+         HIGHLIGHTS + ESPECIFICACIONES
+    =================================================== -->
+    <section class="py-14" style="background:#162030;">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+
+          <!-- Características destacadas -->
+          <div data-animate>
+            <h2 class="font-bold text-white mb-6" style="font-size:1.25rem;">Características destacadas</h2>
+
+            <div style="border-top:1px solid rgba(232,237,242,0.06);">
+
+              <div class="highlight-item">
+                <div style="flex-shrink:0;margin-top:2px;">
+                  <div
+                    style="width:20px;height:20px;border-radius:50%;background:rgba(19,127,236,0.15);border:1px solid rgba(19,127,236,0.3);display:flex;align-items:center;justify-content:center;">
+                    <svg width="10" height="10" fill="none" viewBox="0 0 24 24" stroke="#137fec" stroke-width="3">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                    </svg>
+                  </div>
+                </div>
+                <div>
+                  <div style="font-size:0.875rem;font-weight:700;color:#e8edf2;margin-bottom:0.2rem;">Acero inoxidable
+                    grado 304</div>
+                  <p style="font-size:0.8rem;color:#8899aa;line-height:1.55;">Alta resistencia a la corrosión y al
+                    impacto. Cumple con los requerimientos sanitarios de la industria alimenticia y hospitalaria.</p>
+                </div>
+              </div>
+
+              <div class="highlight-item">
+                <div style="flex-shrink:0;margin-top:2px;">
+                  <div
+                    style="width:20px;height:20px;border-radius:50%;background:rgba(19,127,236,0.15);border:1px solid rgba(19,127,236,0.3);display:flex;align-items:center;justify-content:center;">
+                    <svg width="10" height="10" fill="none" viewBox="0 0 24 24" stroke="#137fec" stroke-width="3">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                    </svg>
+                  </div>
+                </div>
+                <div>
+                  <div style="font-size:0.875rem;font-weight:700;color:#e8edf2;margin-bottom:0.2rem;">Fabricación a
+                    medida exacta</div>
+                  <p style="font-size:0.8rem;color:#8899aa;line-height:1.55;">Se fabrica según las dimensiones que tu
+                    espacio y uso requieren. Largo, ancho y alto personalizables sin recargo por dimensiones especiales.
+                  </p>
+                </div>
+              </div>
+
+              <div class="highlight-item">
+                <div style="flex-shrink:0;margin-top:2px;">
+                  <div
+                    style="width:20px;height:20px;border-radius:50%;background:rgba(19,127,236,0.15);border:1px solid rgba(19,127,236,0.3);display:flex;align-items:center;justify-content:center;">
+                    <svg width="10" height="10" fill="none" viewBox="0 0 24 24" stroke="#137fec" stroke-width="3">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                    </svg>
+                  </div>
+                </div>
+                <div>
+                  <div style="font-size:0.875rem;font-weight:700;color:#e8edf2;margin-bottom:0.2rem;">Patas regulables
+                    con niveladores</div>
+                  <p style="font-size:0.8rem;color:#8899aa;line-height:1.55;">Patas de acero tubular con niveladores de
+                    polietileno en la base. Permite ajuste de altura y protege el piso.</p>
+                </div>
+              </div>
+
+              <div class="highlight-item">
+                <div style="flex-shrink:0;margin-top:2px;">
+                  <div
+                    style="width:20px;height:20px;border-radius:50%;background:rgba(19,127,236,0.15);border:1px solid rgba(19,127,236,0.3);display:flex;align-items:center;justify-content:center;">
+                    <svg width="10" height="10" fill="none" viewBox="0 0 24 24" stroke="#137fec" stroke-width="3">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                    </svg>
+                  </div>
+                </div>
+                <div>
+                  <div style="font-size:0.875rem;font-weight:700;color:#e8edf2;margin-bottom:0.2rem;">Bordes doblados y
+                    soldados</div>
+                  <p style="font-size:0.8rem;color:#8899aa;line-height:1.55;">Cantos doblados y soldados con acabado
+                    pulido para eliminar filos expuestos y facilitar la limpieza en las esquinas.</p>
+                </div>
+              </div>
+
+              <div class="highlight-item">
+                <div style="flex-shrink:0;margin-top:2px;">
+                  <div
+                    style="width:20px;height:20px;border-radius:50%;background:rgba(19,127,236,0.15);border:1px solid rgba(19,127,236,0.3);display:flex;align-items:center;justify-content:center;">
+                    <svg width="10" height="10" fill="none" viewBox="0 0 24 24" stroke="#137fec" stroke-width="3">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                    </svg>
+                  </div>
+                </div>
+                <div>
+                  <div style="font-size:0.875rem;font-weight:700;color:#e8edf2;margin-bottom:0.2rem;">Refuerzos
+                    estructurales opcionales</div>
+                  <p style="font-size:0.8rem;color:#8899aa;line-height:1.55;">Para mesas de gran longitud o alta carga,
+                    se incorporan travesaños y refuerzos longitudinales sin costo adicional en el proceso.</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Especificaciones técnicas -->
+          <div data-animate data-delay="150">
+            <h2 class="font-bold text-white mb-6" style="font-size:1.25rem;">Especificaciones técnicas</h2>
+
+            <div style="border:1px solid rgba(19,127,236,0.1);border-radius:4px;overflow:hidden;">
+              <div style="border-bottom:1px solid rgba(19,127,236,0.08);">
+                <div class="spec-row" style="padding-left:1.25rem;padding-right:1.25rem;">
+                  <span class="spec-label">Grado de acero</span>
+                  <span class="spec-value">AISI 304 / SUS 304</span>
+                </div>
+              </div>
+              <div style="border-bottom:1px solid rgba(19,127,236,0.08);">
+                <div class="spec-row" style="padding-left:1.25rem;padding-right:1.25rem;">
+                  <span class="spec-label">Calibre de lámina</span>
+                  <span class="spec-value">14, 16 o 18 GA (según especificación)</span>
+                </div>
+              </div>
+              <div style="border-bottom:1px solid rgba(19,127,236,0.08);">
+                <div class="spec-row" style="padding-left:1.25rem;padding-right:1.25rem;">
+                  <span class="spec-label">Acabado superficial</span>
+                  <span class="spec-value">Cepillado 2B / Satinado</span>
+                </div>
+              </div>
+              <div style="border-bottom:1px solid rgba(19,127,236,0.08);">
+                <div class="spec-row" style="padding-left:1.25rem;padding-right:1.25rem;">
+                  <span class="spec-label">Largo</span>
+                  <span class="spec-value">A medida (mín. 60 cm)</span>
+                </div>
+              </div>
+              <div style="border-bottom:1px solid rgba(19,127,236,0.08);">
+                <div class="spec-row" style="padding-left:1.25rem;padding-right:1.25rem;">
+                  <span class="spec-label">Ancho</span>
+                  <span class="spec-value">A medida (mín. 40 cm)</span>
+                </div>
+              </div>
+              <div style="border-bottom:1px solid rgba(19,127,236,0.08);">
+                <div class="spec-row" style="padding-left:1.25rem;padding-right:1.25rem;">
+                  <span class="spec-label">Altura estándar</span>
+                  <span class="spec-value">85–90 cm (ajustable)</span>
+                </div>
+              </div>
+              <div style="border-bottom:1px solid rgba(19,127,236,0.08);">
+                <div class="spec-row" style="padding-left:1.25rem;padding-right:1.25rem;">
+                  <span class="spec-label">Carga máxima</span>
+                  <span class="spec-value">150–300 kg (según diseño)</span>
+                </div>
+              </div>
+              <div style="border-bottom:1px solid rgba(19,127,236,0.08);">
+                <div class="spec-row" style="padding-left:1.25rem;padding-right:1.25rem;">
+                  <span class="spec-label">Patas</span>
+                  <span class="spec-value">Tubo cuadrado o redondo + niveladores</span>
+                </div>
+              </div>
+              <div>
+                <div class="spec-row" style="padding-left:1.25rem;padding-right:1.25rem;">
+                  <span class="spec-label">Accesorios opcionales</span>
+                  <span class="spec-value">Repisa inferior, cajones, respaldo, ruedas</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Certifications strip -->
+            <div class="mt-5 grid grid-cols-3 gap-3">
+              <div
+                style="background:#101922;border:1px solid rgba(19,127,236,0.1);border-radius:4px;padding:0.75rem;text-align:center;">
+                <div style="font-size:0.6rem;font-weight:800;letter-spacing:0.15em;color:#137fec;margin-bottom:0.2rem;">
+                  ACERO 304</div>
+                <div style="font-size:0.65rem;color:#8899aa;">Grado alimenticio</div>
+              </div>
+              <div
+                style="background:#101922;border:1px solid rgba(19,127,236,0.1);border-radius:4px;padding:0.75rem;text-align:center;">
+                <div style="font-size:0.6rem;font-weight:800;letter-spacing:0.15em;color:#137fec;margin-bottom:0.2rem;">
+                  AMEDIDA</div>
+                <div style="font-size:0.65rem;color:#8899aa;">100% personalizado</div>
+              </div>
+              <div
+                style="background:#101922;border:1px solid rgba(19,127,236,0.1);border-radius:4px;padding:0.75rem;text-align:center;">
+                <div style="font-size:0.6rem;font-weight:800;letter-spacing:0.15em;color:#137fec;margin-bottom:0.2rem;">
+                  DESDE 2009</div>
+                <div style="font-size:0.65rem;color:#8899aa;">Coahuila, México</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===================================================
+         CTA BANDA
+    =================================================== -->
+    <section class="py-16" style="background:linear-gradient(135deg, #0c58a8 0%, #137fec 55%, #1a90ff 100%);">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 text-center" data-animate>
+        <p
+          style="font-size:0.65rem;font-weight:700;letter-spacing:0.3em;text-transform:uppercase;color:rgba(255,255,255,0.65);margin-bottom:0.75rem;">
+          ¿Te interesa este producto?</p>
+        <h2 class="font-black text-white mb-4" style="font-size:2rem;line-height:1.1;">Cotiza esta mesa a la
+          medida<br>de tu cocina</h2>
+        <p
+          style="color:rgba(255,255,255,0.8);font-size:0.9375rem;margin-bottom:2rem;max-width:420px;margin-left:auto;margin-right:auto;line-height:1.7;">
+          Dinos el largo, ancho y uso que necesitas. Te enviamos una propuesta sin costo ni compromiso.
+        </p>
+        <a href="nosotros.html#contacto"
+          style="background:rgba(255,255,255,0.14);border:1px solid rgba(255,255,255,0.28);color:#fff;"
+          class="btn-primary">
+          Solicitar cotización de este producto
+          <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+          </svg>
+        </a>
+      </div>
+    </section>
+
+
+    <!-- ===================================================
+         PRODUCTOS RELACIONADOS
+    =================================================== -->
+    <section class="py-16 grid-bg-subtle" style="background:#101922;">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+
+        <div class="flex items-end justify-between mb-8" data-animate>
+          <div>
+            <div class="section-tag mb-3">También podría interesarte</div>
+            <h2 class="font-bold text-white" style="font-size:1.5rem;">Productos relacionados</h2>
+          </div>
+          <a href="productos.html" class="btn-outline hidden sm:inline-flex" style="font-size:0.7rem;">Ver catálogo</a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+
+          <a href="detalle-producto.html" class="related-card" data-animate>
+            <div class="rc-img" style="overflow:hidden;">
+              <img src="https://images.unsplash.com/photo-1591105315376-e203bd60e3c3?auto=format&fit=crop&w=400&q=80"
+                alt="Tarja industrial" class="w-full h-full object-cover" loading="lazy" width="400" height="300">
+            </div>
+            <div style="padding:1rem;">
+              <span class="badge" style="display:inline-block;margin-bottom:0.5rem;">Ind. Alimenticia</span>
+              <div style="font-size:0.875rem;font-weight:700;color:#e8edf2;">Tarja Industrial Triple</div>
+            </div>
+          </a>
+
+          <a href="detalle-producto.html" class="related-card" data-animate data-delay="100">
+            <div class="rc-img" style="overflow:hidden;">
+              <img src="https://images.unsplash.com/photo-1758609554462-c415542ce531?auto=format&fit=crop&w=400&q=80"
+                alt="Estantería industrial" class="w-full h-full object-cover" loading="lazy" width="400" height="300">
+            </div>
+            <div style="padding:1rem;">
+              <span class="badge" style="display:inline-block;margin-bottom:0.5rem;">Almacenamiento</span>
+              <div style="font-size:0.875rem;font-weight:700;color:#e8edf2;">Estantería Industrial</div>
+            </div>
+          </a>
+
+          <a href="detalle-producto.html" class="related-card" data-animate data-delay="200">
+            <div class="rc-img" style="overflow:hidden;">
+              <img src="https://images.unsplash.com/photo-1666479258732-5ea17469b610?auto=format&fit=crop&w=400&q=80"
+                alt="Campana extractora" class="w-full h-full object-cover" loading="lazy" width="400" height="300">
+            </div>
+            <div style="padding:1rem;">
+              <span class="badge" style="display:inline-block;margin-bottom:0.5rem;">Ind. Alimenticia</span>
+              <div style="font-size:0.875rem;font-weight:700;color:#e8edf2;">Campana Extractora</div>
+            </div>
+          </a>
+
+          <a href="detalle-producto.html" class="related-card" data-animate data-delay="300">
+            <div class="rc-img" style="overflow:hidden;">
+              <img src="https://images.unsplash.com/photo-1648047547783-8d64bf80c17f?auto=format&fit=crop&w=400&q=80"
+                alt="Mesa instrumental hospitalario" class="w-full h-full object-cover" loading="lazy" width="400"
+                height="300">
+            </div>
+            <div style="padding:1rem;">
+              <span class="badge" style="display:inline-block;margin-bottom:0.5rem;">Hospitalario</span>
+              <div style="font-size:0.875rem;font-weight:700;color:#e8edf2;">Mesa Instrumental Quirúrgico</div>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ============================================
+       FOOTER
+  ============================================ -->
+  <footer style="background:#162030; border-top:1px solid rgba(19,127,236,0.1);">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="py-12 grid grid-cols-1 md:grid-cols-4 gap-10">
+
+        <div class="md:col-span-2">
+          <img src="src/assets/Logo-Sinksa-Horizontal.webp" alt="SINK-SA" class="h-24 w-auto mb-6" width="300"
+            height="96">
+          <p class="mb-5 max-w-xs" style="font-size:0.8125rem;color:#8899aa;line-height:1.7;">
+            Fabricantes y distribuidores de equipos de acero inoxidable para cocinas industriales y sector hospitalario.
+            Desde 2009 en Castaños, Coahuila.
+          </p>
+          <div style="display:flex;gap:1.25rem;">
+            <!-- Facebook -->
+            <a href="https://www.facebook.com/p/Sink-Sa-61564653401385/" target="_blank" rel="noopener"
+              aria-label="Facebook" style="color:#8899aa; transition:color 0.2s;"
+              onmouseover="this.style.color='#137fec'" onmouseout="this.style.color='#8899aa'">
+              <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+              </svg>
+            </a>
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/sinksa4/" target="_blank" rel="noopener" aria-label="Instagram"
+              style="color:#8899aa; transition:color 0.2s;" onmouseover="this.style.color='#137fec'"
+              onmouseout="this.style.color='#8899aa'">
+              <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.981 1.28.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+              </svg>
+            </a>
+            <!-- WhatsApp -->
+            <a href="https://wa.me/528661234567" target="_blank" rel="noopener" aria-label="WhatsApp"
+              style="color:#8899aa; transition:color 0.2s;" onmouseover="this.style.color='#137fec'"
+              onmouseout="this.style.color='#8899aa'">
+              <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <div
+            style="font-size:0.65rem;font-weight:700;letter-spacing:0.22em;text-transform:uppercase;color:#8899aa;margin-bottom:1rem;">
+            Navegación</div>
+          <ul style="display:flex;flex-direction:column;gap:0.625rem;">
+            <li><a href="index.html"
+                style="font-size:0.8125rem;color:rgba(232,237,242,0.6);text-decoration:none;transition:color 0.2s;"
+                onmouseover="this.style.color='#137fec'"
+                onmouseout="this.style.color='rgba(232,237,242,0.6)'">Inicio</a>
+            </li>
+            <li><a href="productos.html"
+                style="font-size:0.8125rem;color:rgba(232,237,242,0.6);text-decoration:none;transition:color 0.2s;"
+                onmouseover="this.style.color='#137fec'" onmouseout="this.style.color='rgba(232,237,242,0.6)'">Catálogo
+                de productos</a></li>
+            <li><a href="nosotros.html"
+                style="font-size:0.8125rem;color:rgba(232,237,242,0.6);text-decoration:none;transition:color 0.2s;"
+                onmouseover="this.style.color='#137fec'"
+                onmouseout="this.style.color='rgba(232,237,242,0.6)'">Nosotros</a></li>
+            <li><a href="nosotros.html#contacto"
+                style="font-size:0.8125rem;color:rgba(232,237,242,0.6);text-decoration:none;transition:color 0.2s;"
+                onmouseover="this.style.color='#137fec'"
+                onmouseout="this.style.color='rgba(232,237,242,0.6)'">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div
+            style="font-size:0.65rem;font-weight:700;letter-spacing:0.22em;text-transform:uppercase;color:#8899aa;margin-bottom:1rem;">
+            Contacto</div>
+          <div style="display:flex;flex-direction:column;gap:0.625rem;">
+            <p style="font-size:0.8125rem;color:rgba(232,237,242,0.6);line-height:1.6;">Blvd. Gustavo Galaz #230<br>Col.
+              Libertad, Castaños, Coahuila</p>
+            <a href="mailto:ventas@sinksa.com.mx"
+              style="font-size:0.8125rem;color:rgba(232,237,242,0.6);text-decoration:none;transition:color 0.2s;"
+              onmouseover="this.style.color='#137fec'"
+              onmouseout="this.style.color='rgba(232,237,242,0.6)'">ventas@sinksa.com.mx</a>
+          </div>
+        </div>
+
+      </div>
+      <hr class="metal-line">
+      <div class="py-5 flex flex-col sm:flex-row items-center justify-between gap-2">
+        <p style="font-size:0.75rem;color:#8899aa;">© 2026 SINK-SA. Todos los derechos reservados.</p>
+        <p style="font-size:0.75rem;color:rgba(136,153,170,0.45);">Castaños, Coahuila, México</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="src/js/main.js"></script>
+  <script>
+    // Thumbnail switcher
+    function switchImg(el, src) {
+      document.querySelectorAll('.thumb-item').forEach(t => t.classList.remove('active'));
+      el.classList.add('active');
+      const main = document.getElementById('main-product-img');
+      if (main) main.src = src;
+    }
+  </script>
+  <!-- Chat Widget Sink-SA -->
+  <style>:root { --accent: #137fec; --primary: #0a5ebc; --accent-amber: #137fec; }</style>
+  <script src="src/js/chat-widget.js"></script>
+  <script>VeltixWidget.init();</script>
+</body>
+
+</html>
